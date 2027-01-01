@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0509-fibonacci-number) |
 ## Two Pointers
@@ -90,4 +91,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0543-diameter-of-binary-tree) |
+## Array
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harkiratcoder/LeetCode-Solutions-/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
